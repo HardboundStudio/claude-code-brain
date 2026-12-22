@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.tmp
+.locks/
+hook-errors.log
+.claude/settings.local.json
+.DS_Store
