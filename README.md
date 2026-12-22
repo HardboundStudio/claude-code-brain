@@ -1,6 +1,6 @@
-# claude-code-brain
+# Claude Code brain: a small AI operating system (AI OS)
 
-This is a folder of plain files that gives Claude Code a memory of who you are, what you are working on, what you decided and what is still open. Several Claude Code sessions can use the folder at the same time, because its tools make each writer wait its turn.
+People call a setup like this a second brain or an AI operating system (AI OS). It is a folder of plain files that gives Claude Code a memory of who you are, what you are working on, what you decided and what is still open. Several Claude Code sessions can use the folder at the same time, because its tools make each writer wait its turn.
 
 It is for people who run Claude Code on more than one project, or in more than one window, and are tired of explaining the same things to each new session. You need Claude Code and Python 3.9 or later. There is nothing else to install.
 
@@ -96,4 +96,4 @@ If you left out `--hooks`, copy `hooks/settings.example.json` to `.claude/settin
 
 MIT. See [LICENSE](LICENSE).
 
-Made by [Hardbound Studio](https://hardboundstudio.com/?utm_source=github&utm_medium=readme&utm_campaign=claude-code-brain), private apps bought once.
+Made by [Hardbound Studio](https://hardboundstudio.com/?utm_source=github&utm_medium=readme&utm_campaign=claude-code-brain-ai-os), private apps bought once.
